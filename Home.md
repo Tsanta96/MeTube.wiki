@@ -4,6 +4,6 @@ Welcome to the MeTube wiki!
 MeTube Live
 * [MVP List](https://github.com/Tsanta96/MeTube/wiki/MVP-List)
 * [Schema](https://github.com/Tsanta96/MeTube/wiki/Schema)
-* [Sample State](https://github.com/Tsanta96/MeTube/wiki/Backend-Routes)
+* [Sample State](https://github.com/Tsanta96/MeTube/wiki/Sample-State)
 * Frontend Routes
 * Backend Routes
